@@ -12,3 +12,6 @@ Privacy: https://ontrckapp.com/privacy · Terms: https://ontrckapp.com/terms · 
 - `.claude-plugin/plugin.json` — plugin manifest
 - `.mcp.json` — the onTrack connector (`https://api.ontrckapp.com/mcp`)
 - `skills/ontrack-coach/SKILL.md` — how Claude coaches with your data
+
+## Data and privacy
+The plugin contains no code that runs on your computer. It only declares the onTrack connector, `https://api.ontrckapp.com/mcp`, and a skill (instructions for Claude). When you use it, Claude sends requests to that connector, signed in as you, and receives your own onTrack data: profile and training settings, workouts and records, statistics, body weight and measurements. Claude can also prepare changes (a program, a logged workout, a weigh-in), which you approve before anything is saved. Data goes nowhere else. See the privacy policy at https://ontrckapp.com/privacy.
