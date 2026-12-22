@@ -1,0 +1,7 @@
+{
+  "name": "ontrack",
+  "version": "0.1.0",
+  "description": "Your onTrack training coach: reads your real workouts, records and progress, builds and adjusts your program, logs sessions and weigh-ins, and imports old workouts. Every change is previewed and approved first, and can be undone for 7 days.",
+  "homepage": "https://ontrckapp.com",
+  "keywords": ["fitness", "workout", "training", "strength"]
+}

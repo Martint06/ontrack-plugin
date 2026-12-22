@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ontrack": {
+      "type": "http",
+      "url": "https://api.ontrckapp.com/mcp"
+    }
+  }
+}
